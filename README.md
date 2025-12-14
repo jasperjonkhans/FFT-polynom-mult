@@ -1,10 +1,6 @@
 # FFT Polynomial Multiplication
 
-A C implementation of polynomial multiplication with $O(n \log n)$ time complexity using the Fast Fourier Transform (FFT).
-
-## Overview
-
-This tool allows for efficient multiplication of two polynomials. It supports complex coefficients and includes utilities for random polynomial generation for testing purposes.
+A C implementation of polynomial multiplication with $O(n \log n)$ time complexity using the Fast Fourier Transform (FFT). This is an educational project and is not optimized for high performance.
 
 ## Compilation
 
